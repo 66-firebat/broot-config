@@ -275,10 +275,11 @@ verbs: [
     # ------------------------------------------------------------------
     # Custom keymap (user verbs are matched before broot's builtins).
     # ------------------------------------------------------------------
-    # Move the staging toggle off ctrl-g: a verb with only a
-    # `key` and no execution unbinds that key everywhere.
+    # ctrl-g triggers the same `escape` internal as ESC: go back to the
+    # previous state, or quit if quit_on_last_cancel is set in conf.hjson.
     {
         key: ctrl-g
+        internal: escape
     }
     # ctrl-s stages/unstages the selection.
     # NOTE: broot's builtin `:search_again` (total search) uses ctrl-s; this
