@@ -69,7 +69,7 @@ verbs: [
         shortcut: e
         key: enter
         apply_to: text_file
-        external: "nvim --server /tmp/nvim-server.sock --remote-tab +{line} {file:space-separated}"
+        external: "nvim --server ${NVIM:-/tmp/nvim-server.sock} --remote-tab +{line} {file:space-separated}"
         leave_broot: true
     }
     # Copy the complete path of the selection to the clipboard.
